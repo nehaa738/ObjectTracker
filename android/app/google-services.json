@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "620106043051",
+    "firebase_url": "https://objecttracker-a4bf7-default-rtdb.firebaseio.com",
+    "project_id": "objecttracker-a4bf7",
+    "storage_bucket": "objecttracker-a4bf7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620106043051:android:30266eda683598a8d231ee",
+        "android_client_info": {
+          "package_name": "com.objecttracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb5u0T39ATgC2PQUE2sw1ZMKtBApAAwVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
